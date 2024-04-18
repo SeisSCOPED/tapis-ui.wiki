@@ -1,4 +1,4 @@
-Welcome to the SeisSCOPED tapis-ui wiki!
+# Welcome to the SeisSCOPED tapis-ui wiki!
 
 For a user guide for navigating the UI, check out this [page](https://github.com/SeisSCOPED/tapis-ui/wiki/The-SeisSCOPED-Tapis-UI)
 
