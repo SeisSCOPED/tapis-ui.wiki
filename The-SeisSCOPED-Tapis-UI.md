@@ -4,17 +4,31 @@ Here we will show you how to use the UI.
 
 ## Getting Started
 
-To get started using the UI, you must first go to the [website](https://seisscoped.org/tapis-ui/#/) and login. You must be registered under the scoped Tapis tenant to have access to the scoped UI. When you first enter the website, you should be prompted with the page below. 
+To get started using the UI, you must first go to the [website](https://seisscoped.org/tapis-ui/#/) and login. You must be registered under the scoped Tapis tenant to have access to the scoped UI. When you first enter the website, you should be prompted with the page below. Press the log in card and log in with your credentials.  
 
-<img width="800" alt="Screenshot 2024-04-05 at 3 02 41 PM" src="https://github.com/SeisSCOPED/tapis-ui/assets/111920176/15cd2b1f-009a-426f-9452-09aa2827717e">
+<img width="1840" alt="Screenshot 2024-04-18 at 11 43 31 AM" src="https://github.com/SeisSCOPED/tapis-ui/assets/111920176/d4a14165-4c67-454e-9b38-0c39a44e8ba6">
 
 Once you've logged in, you should see the SCOPED dashboard. This dashboard contains bookmarks for you Systems, Files, Applications, and Jobs, along with relevant information. Clicking on any of these cards will take you to the relevant page. You can also access these pages using the toolbar on the left. 
 
-<img width="800" alt="Screenshot 2024-04-05 at 3 02 53 PM" src="https://github.com/SeisSCOPED/tapis-ui/assets/111920176/b2dbada8-ed33-4a4b-b7f2-078ea1956ebc">
+<img width="1840" alt="Screenshot 2024-04-18 at 11 44 02 AM" src="https://github.com/SeisSCOPED/tapis-ui/assets/111920176/3b5239cf-86a3-492b-b02e-64027d8edbd2">
 
-For instructions on how to use each API, go to the appropriate link below:
+For instructions on how to use each API, go to the appropriate Section below:
 
-- Systems
-- Files
-- Apps
-- Jobs
+## Systems
+
+On the systems page you will see a list of all the systems visible to you, either your own or public systems. Note that you may not have execution credentials for each system, as this list shows all visible systems. Adding your credentials to system will be discussed in the Files section. The system toolbar at the top of the page provides the ability for users create, delete, and undelete a system.  
+
+From the list of visible systems, if you click on a system you will see the details for that system, along with a systems detail toolbar that has buttons for you to share and unshare a system publicly and create a child system from the selected system. 
+
+<img width="1840" alt="Screenshot 2024-04-18 at 11 42 22 AM" src="https://github.com/SeisSCOPED/tapis-ui/assets/111920176/1a2305d0-1639-4ad0-82da-eeea672b8c87">
+
+
+## Files
+
+
+
+
+## Apps
+
+
+## Jobs
