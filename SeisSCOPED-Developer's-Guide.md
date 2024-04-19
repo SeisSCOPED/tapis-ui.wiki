@@ -1,0 +1,1 @@
+VSCode (Visual Studios Code) is recommended as it makes a lot of processes (including developing) easier.
