@@ -1,3 +1,4 @@
+# SeisSCOPED Developer's Guide
 > VSCode (Visual Studios Code) is recommended as it makes a lot of processes (including developing) easier. GitHub Pages and npm are also used in this project; getting familiar with and understanding these components is highly recommended.
 
 ## Prerequisites
