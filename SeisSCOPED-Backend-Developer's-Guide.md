@@ -1,4 +1,4 @@
-# SeisSCOPED Backend(?) Developer's Guide
+# SeisSCOPED Backend Developer's Guide
 
 ## Creating a New App
 
