@@ -60,6 +60,14 @@ npm run prettier
 
 ## Resources
 
+### Tapis UI folder structure Resources
+
 To further understand the layout of the files and any other useful information regarding Tapis UI, [click here.](https://github.com/tapis-project/tapis-ui/wiki)
 
 It is recommended to read through the [React-Query Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/React-Query-Developer's-Guide) and the [UI Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/UI-Developer's-Guide).
+
+### React App Resources
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
