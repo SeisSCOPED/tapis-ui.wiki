@@ -60,7 +60,7 @@ npm run prettier
 
 ## Resources
 
-### Tapis UI Resources
+### Tapis UI
 
 To further understand the layout of the files and any other useful information regarding Tapis UI, [click here.](https://github.com/tapis-project/tapis-ui/wiki)
 
@@ -70,7 +70,7 @@ It is recommended to read through the [React-Query Developer's Guide](https://gi
 
 Tapis function(?) documentation can be found in the [Tapis Live Docs](https://tapis-project.github.io/live-docs/).
 
-### React App Resources
+### React App
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
