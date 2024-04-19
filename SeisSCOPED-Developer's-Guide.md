@@ -60,7 +60,7 @@ npm run prettier
 
 ## Resources
 
-### Tapis UI folder structure Resources
+### Tapis UI Resources
 
 To further understand the layout of the files and any other useful information regarding Tapis UI, [click here.](https://github.com/tapis-project/tapis-ui/wiki)
 
