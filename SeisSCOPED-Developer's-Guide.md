@@ -66,6 +66,10 @@ To further understand the layout of the files and any other useful information r
 
 It is recommended to read through the [React-Query Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/React-Query-Developer's-Guide) and the [UI Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/UI-Developer's-Guide).
 
+### Tapis Live Docs
+
+Tapis function(?) documentation can be found in the [Tapis Live Docs](https://tapis-project.github.io/live-docs/).
+
 ### React App Resources
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
