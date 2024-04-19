@@ -25,10 +25,26 @@ From the list of visible systems, if you click on a system you will see the deta
 
 ## Files
 
+On the Files page, you will see a list of all the files associated with every system visible to you.
+(screenshot of files page here)
 
+If you do not have credentials to a specific system, an automatic prompt will appear when clicking on the system files folder.
+(screenshot of adding credentials here)
 
+Following successful credential registration and assuming no other errors are encountered, you will be granted access to the files on that system.
+(screenshot of files of a system)
 
 ## Apps
 
+On the Apps page, you will see a list of personal and public apps.
+(screenshot of apps page)
+
+This interface facilitates the creation of job submissions for the designated application, where parameters can be added or changed as needed.
+(screenshot of an app being selected)
 
 ## Jobs
+
+On the Jobs page, you will see all jobs: queued, running, and completed.
+(jobs page screenshot)
+
+The status of the job is shown next to the name of the job. A few of the different statuses: ``PENDING``, ``PROCESSING_INPUTS``, ``STAGING_INPUTS``, ``QUEUED``, ``RUNNING``, ``FINISHED``, ``FAILED``, etc.
