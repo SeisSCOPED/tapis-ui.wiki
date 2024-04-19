@@ -3,6 +3,8 @@
 
 ## Prerequisites
 
+### Gaining Access
+
 Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to your local development environment:
 
 ```
@@ -18,4 +20,19 @@ After cloning the GitHub repository, the next step is to install its dependencie
 npm install
 ```
 
+Utilizing a development server with npm during UI development enables real-time visualization of changes:
 
+```
+npm start
+```
+
+This is what the success message should contain:
+
+```
+Compiled successfully!
+
+You can now view tapis-ui-cra in the browser.
+
+Local:            http://localhost:3000/scoped-tapis-ui
+```
+> If the website does not automatically open, copy and paste the URL for the ``Local`` website.
