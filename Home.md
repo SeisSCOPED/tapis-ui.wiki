@@ -4,4 +4,4 @@ For a user guide for navigating the UI, check out this [page](https://github.com
 
 For Tapis specific documentation, [click here.](https://tapis.readthedocs.io/en/latest/index.html)
 
-
+For the Developer's Guide, [click here.](https://github.com/SeisSCOPED/tapis-ui/wiki/SeisSCOPED-Developer's-Guide).
