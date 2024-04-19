@@ -10,7 +10,7 @@ git clone git@github.com:SeisSCOPED/tapis-ui.git .
 ```
 > Note: Creating a fork is recommended when a personal GitHub-pages website (gh-pages) is used to test developed code.
 
-## Node Package Manager (npm)
+### Node Package Manager (npm)
 
 After cloning the GitHub repository, the next step is to install its dependencies using npm:
 
