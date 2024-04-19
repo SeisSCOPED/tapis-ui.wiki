@@ -5,20 +5,24 @@
 
 ### Gaining Access
 
-Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to your local development environment:
+Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to the local development environment:
 
 ```
 git clone git@github.com:SeisSCOPED/tapis-ui.git .
 ```
 > Note: Creating a fork is recommended when a personal GitHub-pages website (gh-pages) is used to test developed code.
 
-### Node Package Manager (npm)
+## Node Package Manager (npm)
+
+### Installing Dependencies
 
 After cloning the GitHub repository, the next step is to install its dependencies using npm:
 
 ```
 npm install
 ```
+
+### Development Server
 
 Utilizing a development server with npm during UI development enables real-time visualization of changes:
 
@@ -35,4 +39,21 @@ You can now view tapis-ui-cra in the browser.
 
 Local:            http://localhost:3000/scoped-tapis-ui
 ```
-> If the website does not automatically open, copy and paste the URL for the ``Local`` website.
+> If the website does not automatically open, copy and paste the URL for ``Local``.
+
+### Pushing Changes to a Website
+
+To push changes to the SeisSCOPED website ([https://seisscoped.org/tapis-ui/#/](https://seisscoped.org/tapis-ui/#/)) or any other website (like a personal gh-pages website for testing purposes), confirm that the ``homepage`` value in the ``package.json`` file is set to the desired website URL. Then run the command:
+
+```
+npm run gh-pages
+```
+> Upon familiarization with npm's functionality and purpose, it becomes evident that ``npm run`` executes a designated script within the ``scripts`` section of the ``package.json`` file.
+
+### Code Formatting
+
+BEFORE PUSHING TO THE GITHUB REPOSITORY, ensure the code formatting adheres to the established repository standards. Use the following command:
+```
+npm run prettier
+```
+> Test to confirm all files are formatted correctly with the ``npm run lint``. If there are any error messages after running ``lint`` command, resolve the formatting issues.
