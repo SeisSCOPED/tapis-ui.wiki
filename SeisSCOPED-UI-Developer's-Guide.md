@@ -68,7 +68,7 @@ It is recommended to read through the [React-Query Developer's Guide](https://gi
 
 ### Tapis Live Docs
 
-Tapis function(?) documentation can be found in the [Tapis Live Docs](https://tapis-project.github.io/live-docs/).
+Tapis API documentation can be found in the [Tapis Live Docs](https://tapis-project.github.io/live-docs/).
 
 ### React App
 
