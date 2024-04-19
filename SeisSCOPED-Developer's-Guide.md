@@ -57,3 +57,7 @@ BEFORE PUSHING TO THE GITHUB REPOSITORY, ensure the code formatting adheres to t
 npm run prettier
 ```
 > Test to confirm all files are formatted correctly with the ``npm run lint``. If there are any error messages after running ``lint`` command, resolve the formatting issues.
+
+## Resources
+
+To further understand the layout of the files and any other useful information regarding Tapis UI, [click here.](https://github.com/tapis-project/tapis-ui/wiki)
