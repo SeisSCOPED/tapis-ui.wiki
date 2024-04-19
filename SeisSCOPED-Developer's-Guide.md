@@ -1,8 +1,8 @@
 VSCode (Visual Studios Code) is recommended as it makes a lot of processes (including developing) easier.
 
-## Pre-requisites
+## Prerequisites
 
-Before starting developments for the UI, make sure to gain access to the GitHub repository. Once granted access, clone the repository to your local development environment:
+Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to your local development environment:
 
 ```
 git clone git@github.com:SeisSCOPED/tapis-ui.git .
