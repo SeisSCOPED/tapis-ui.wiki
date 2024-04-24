@@ -26,7 +26,7 @@ From the list of visible systems, if you click on a system you will see the deta
 ## Files
 
 On the Files page, you will see a list of all the files associated with every system visible to you.
-<img width="1440" alt="image" src="https://github.com/SeisSCOPED/tapis-ui/assets/91847206/de3de064-660e-4aa1-bfa9-f00b84d1192c">
+<img width="1462" alt="image" src="https://github.com/SeisSCOPED/tapis-ui/assets/91847206/b487307a-8ce5-4bc9-89ed-e2339161a6eb">
 
 If you do not have credentials to a specific system, an automatic prompt will appear when clicking on the system files folder.
 (screenshot of adding credentials here)
