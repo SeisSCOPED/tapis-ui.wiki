@@ -1,9 +1,9 @@
-# SeisSCOPED UI Developer's Guide
+# UI Developer's Guide
 > VSCode (Visual Studios Code) is recommended as it makes a lot of processes (including developing) easier. GitHub Pages and npm are also used in this project; getting familiar with and understanding these components is highly recommended.
 
 ## Prerequisites
 
-### Gaining Access
+Gaining Access
 
 Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to the local development environment:
 
@@ -57,6 +57,16 @@ BEFORE PUSHING TO THE GITHUB REPOSITORY, ensure the code formatting adheres to t
 npm run prettier
 ```
 > Test to confirm all files are formatted correctly with the ``npm run lint``. If there are any error messages after running ``lint`` command, resolve the formatting issues.
+
+# Backend Developer's Guide
+
+## Creating a New App
+
+(Jackson will make this section)
+
+## Tapis CLI
+
+Utilize the Tapis CLI to easily implement changes to the Tapis APIs. [Click here](https://github.com/tapis-project/tapisv3-cli) to go to the GitHub repository for the Tapis CLI and refer to the ``README`` for installation and usage.
 
 ## Resources
 
