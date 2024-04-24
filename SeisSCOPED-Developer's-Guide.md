@@ -14,7 +14,7 @@ git clone git@github.com:SeisSCOPED/tapis-ui.git .
 
 ## Node Package Manager (npm)
 
-### Installing Dependencies
+**Installing Dependencies**
 
 After cloning the GitHub repository, the next step is to install its dependencies using npm:
 
@@ -22,7 +22,7 @@ After cloning the GitHub repository, the next step is to install its dependencie
 npm install
 ```
 
-### Development Server
+**Development Server**
 
 Utilizing a development server with npm during UI development enables real-time visualization of changes:
 
@@ -41,7 +41,7 @@ Local:            http://localhost:3000/scoped-tapis-ui
 ```
 > If the website does not automatically open, copy and paste the URL for ``Local``.
 
-### Pushing Changes to a Website
+**Pushing Changes to a Website**
 
 To push changes to the SeisSCOPED website ([https://seisscoped.org/tapis-ui/#/](https://seisscoped.org/tapis-ui/#/)) or any other website (like a personal gh-pages website for testing purposes), confirm that the ``homepage`` value in the ``package.json`` file is set to the desired website URL. Then run the command:
 
@@ -50,7 +50,7 @@ npm run gh-pages
 ```
 > Upon familiarization with npm's functionality and purpose, it becomes evident that ``npm run`` executes a designated script within the ``scripts`` section of the ``package.json`` file.
 
-### Code Formatting
+**Code Formatting**
 
 BEFORE PUSHING TO THE GITHUB REPOSITORY, ensure the code formatting adheres to the established repository standards. Use the following command:
 ```
@@ -70,17 +70,17 @@ Utilize the Tapis CLI to easily implement changes to the Tapis APIs. [Click here
 
 ## Resources
 
-### Tapis UI
+**Tapis UI**
 
 To further understand the layout of the files and any other useful information regarding Tapis UI, [click here.](https://github.com/tapis-project/tapis-ui/wiki)
 
 It is recommended to read through the [React-Query Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/React-Query-Developer's-Guide) and the [UI Developer's Guide](https://github.com/tapis-project/tapis-ui/wiki/UI-Developer's-Guide).
 
-### Tapis Live Docs
+**Tapis Live Docs**
 
 Tapis API documentation can be found in the [Tapis Live Docs](https://tapis-project.github.io/live-docs/).
 
-### React App
+**React App**
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
