@@ -3,7 +3,7 @@
 
 ## Prerequisites
 
-Gaining Access
+**Gaining Access**
 
 Before starting developments for the UI, gain access to the GitHub repository. Once granted access, clone the repository to the local development environment:
 
