@@ -34,6 +34,8 @@ If you do not have credentials to a specific system, an automatic prompt will ap
 Following successful credential registration and assuming no other errors are encountered, refresh the page and you will be granted access to the files on that system.
 <img width="1462" alt="image" src="https://github.com/SeisSCOPED/tapis-ui/assets/91847206/83876a84-9e53-42ea-ae91-3a57d98ec56f">
 
+As shown above, the files page toolbar has many options for file management and file operations.
+
 ## Apps
 
 On the Apps page, you will see a list of personal and public apps.
@@ -42,9 +44,13 @@ On the Apps page, you will see a list of personal and public apps.
 This interface facilitates the creation of job submissions for the designated application, where parameters can be added or changed as needed.
 <img width="1462" alt="image" src="https://github.com/SeisSCOPED/tapis-ui/assets/91847206/ce829f0f-f17c-4d20-85b2-cfc76b701cd8">
 
+There is also the option to create an app with the create app button in the apps toolbar.
+
 ## Jobs
 
 On the Jobs page, you will see all jobs: queued, running, and completed.
 <img width="1462" alt="image" src="https://github.com/SeisSCOPED/tapis-ui/assets/91847206/f5ecc28f-6b2f-41ba-b34f-9722400ba004">
 
 The status of the job is shown next to the name of the job. A few of the different statuses: ``PENDING``, ``PROCESSING_INPUTS``, ``STAGING_INPUTS``, ``QUEUED``, ``RUNNING``, ``FINISHED``, ``FAILED``, etc.
+
+Clicking on a job will also show you the job details, giving you information about a job.
