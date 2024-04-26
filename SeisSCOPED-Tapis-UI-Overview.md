@@ -2,7 +2,7 @@ Welcome to the tapis-ui wiki!
 
 Here we will show you how to use the UI. 
 
-## Getting Started
+# Getting Started
 
 To get started using the UI, you must first go to the [website](https://seisscoped.org/tapis-ui/#/) and login. You must be registered under the scoped Tapis tenant to have access to the scoped UI. When you first enter the website, you should be prompted with the page below. Press the log in card and log in with your credentials.  
 
@@ -54,3 +54,5 @@ On the Jobs page, you will see all jobs: queued, running, and completed.
 The status of the job is shown next to the name of the job. A few of the different statuses: ``PENDING``, ``PROCESSING_INPUTS``, ``STAGING_INPUTS``, ``QUEUED``, ``RUNNING``, ``FINISHED``, ``FAILED``, etc.
 
 Clicking on a job will also show you the job details, giving you information about a job.
+
+
